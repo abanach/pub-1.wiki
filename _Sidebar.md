@@ -8,3 +8,24 @@ not sure if nesting works
 export wordCount=`echo hello world" | wc`
 ```
 if i put enough stuff in here, will github add a vertical scrollbar?
+
+***
+apparently
+i
+have
+to
+add
+lots
+of
+lines
+as 
+a
+small 
+number
+of 
+lines
+don't 
+produce
+the 
+desired
+effect
