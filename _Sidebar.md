@@ -50,8 +50,8 @@ effect
 
 ***
 also github removes lines unless there is a blank line in between
-![Gandalf](https://static.wikia.nocookie.net/lotr/images/e/e7/Gandalf_the_Grey.jpg/revision/latest?cb=20121110131754)
 ***
 no scrollbar is added, the sidebar just gets bigger and you use the webpage scrollbar to scroll through the sidebar
 ***
 a picture...
+![Gandalf](https://static.wikia.nocookie.net/lotr/images/e/e7/Gandalf_the_Grey.jpg/revision/latest?cb=20121110131754)
