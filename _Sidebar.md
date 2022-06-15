@@ -10,9 +10,12 @@ export wordCount=`echo hello world" | wc`
 if i put enough stuff in here, will github add a vertical scrollbar?
 
 ***
-apparently \n
-i \n
-have \n
+apparently
+
+i
+
+have
+
 to
 add
 lots
@@ -31,4 +34,4 @@ desired
 effect
 
 ***
-also github removes lines
+also github removes lines unless there is a blank line in between
