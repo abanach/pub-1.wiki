@@ -10,7 +10,7 @@ export wordCount=`echo hello world" | wc`
 if i put enough stuff in here, will github add a vertical scrollbar?
 
 ***
-apparently
+apparently[^1]
 
 i
 
@@ -57,3 +57,5 @@ a picture...
 ![Gandalf](https://static.wikia.nocookie.net/lotr/images/e/e7/Gandalf_the_Grey.jpg/revision/latest?cb=20121110131754)
 ***
 [link](wiki/sub-page-1) to another page? yup.
+***
+[^1]: a footnote
